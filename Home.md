@@ -69,9 +69,9 @@ At the end of your code, you have the values of every registers declared in your
 ## Links to the documentation
 
 - [Error Codes](https://github.com/Program132/SASM/wiki/Errors-Codes)
-- [MOV Instruction](https://github.com/Program132/SASM/wiki/MOV-Instruction)
-- [STR Instruction](str.md)
-- [LDR Instruction](ldr.md)
+- [MOV Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#mov-instruction)
+- [STR Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#str-instruction)
+- [LDR Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#ldr-instruction)
 - [ADD Instruction](add.md)
 - [SUB Instruction](sub.md)
 - [B Instruction](b.md)
