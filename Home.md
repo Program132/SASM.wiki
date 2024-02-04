@@ -75,4 +75,4 @@ At the end of your code, you have the values of every registers declared in your
 - [B Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#b-instruction)
 - [ADD Instruction](https://github.com/Program132/SASM/wiki/4.-Math#add-instruction)
 - [SUB Instruction](https://github.com/Program132/SASM/wiki/4.-Math#sub-instruction)
-- [Conditions Instructions](conditions.md)
+- [Conditions Instructions](https://github.com/Program132/SASM/wiki/5.-Conditions)
