@@ -69,10 +69,10 @@ At the end of your code, you have the values of every registers declared in your
 ## Links to the documentation
 
 - [Error Codes](https://github.com/Program132/SASM/wiki/2.-Errors-Codes)
-- [MOV Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#mov-instruction)
-- [STR Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#str-instruction)
-- [LDR Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#ldr-instruction)
-- [B Instruction](https://github.com/Program132/SASM/wiki/Basics-Instructions#b-instruction)
+- [MOV Instruction](https://github.com/Program132/SASM/wiki/3.-Basics-Instructions#mov-instruction)
+- [STR Instruction](https://github.com/Program132/SASM/wiki/3.-Basics-Instructions#str-instruction)
+- [LDR Instruction](https://github.com/Program132/SASM/wiki/3.-Basics-Instructions#ldr-instruction)
+- [B Instruction](https://github.com/Program132/SASM/wiki/3.-Basics-Instructions#b-instruction)
 - [ADD Instruction](https://github.com/Program132/SASM/wiki/4.-Math#add-instruction)
 - [SUB Instruction](https://github.com/Program132/SASM/wiki/4.-Math#sub-instruction)
 - [Conditions Instructions](https://github.com/Program132/SASM/wiki/5.-Conditions)
